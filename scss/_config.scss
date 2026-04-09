@@ -1,0 +1,19 @@
+//huvisagchid
+$website-width: 1280px;
+// $main-color: #8aaee0;
+$main-color: #628ecb;
+$light-color: #f0f3fa;
+$medium-color: #b1c9ef;
+$dark-color: #12284b;
+// $dark-color: #0055a0;
+$bg-image: url('../img/backg.jpg');
+$bg-image: url('../img/sea.jpg');
+
+//textiin ungiig solih
+@function set-text-color($color) {
+  @if(lightness($color) > 50) {
+    @return #000;
+  } @else {
+    @return #fff;
+  }
+}
